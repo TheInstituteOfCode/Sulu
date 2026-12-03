@@ -1,6 +1,8 @@
 collections:
   posts:
     output: true
+  services: 
+    output: true
   shoots:
     output: true
   spaces:
@@ -10,8 +12,7 @@ collections:
   galleryCards: 
     output: false
     sort_by: order
-  services: 
-    output: true
+
 
 plugins:
   - jekyll-sitemap
